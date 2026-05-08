@@ -1,0 +1,249 @@
+/* =========================
+   Elijah Person Portfolio
+   ========================= */
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f6f2;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-bottom: 2px solid #ddd;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header h2 {
+    color: #9b6b3f;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin: 10px 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #9b6b3f;
+}
+
+/* HAMBURGER BUTTON */
+#menuBtn {
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    background: #9b6b3f;
+    color: white;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* MOBILE NAV */
+#navMenu {
+    display: none;
+}
+
+#navMenu.active {
+    display: block;
+}
+
+/* MAIN */
+main {
+    padding: 20px;
+}
+
+/* CARD (FIXED ALIGNMENT) */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 40px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    max-width: 700px;        /* centers content */
+    text-align: left;        /* fixes paragraph alignment */
+}
+
+/* PARAGRAPH SPACING */
+.card p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    gap: 15px;
+}
+
+/* IMAGE */
+img {
+    max-width: 100%;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 10px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background-color: #9b6b3f;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+/* AUDIO */
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* =========================
+   CONTACT FORM
+   ========================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100%;
+}
+
+/* BUTTON */
+button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: #9b6b3f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #6b5e4e;
+}
+
+/* MAP */
+iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-top: 2px solid #ddd;
+}
+
+footer a {
+    color: #9b6b3f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   TABLET VIEW
+   ========================= */
+@media (min-width: 600px) {
+
+    #navMenu {
+        display: block;
+    }
+
+    #menuBtn {
+        display: none;
+    }
+
+    nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    main {
+        max-width: 1000px;
+        margin: auto;
+    }
+}
+
+/* =========================
+   DESKTOP VIEW
+   ========================= */
+@media (min-width: 900px) {
+
+    header h1 {
+        font-size: 2.8rem;
+    }
+
+    .card:hover {
+        transform: translateY(-3px);
+        transition: 0.3s;
+    }
+}
